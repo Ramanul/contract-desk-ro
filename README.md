@@ -86,3 +86,13 @@ strong (finding and quoting exactly).
 1. Rule pack as data (YAML) so a firm can load its own checklist.
 2. PDF catalogue of red flags for public procurement (Legea 98/2016) — needs verified citations first.
 3. Diff mode: compare a counterparty's redline against our position set.
+
+## License
+
+This repository is licensed under the **PolyForm Shield License 1.0.0** (see [`LICENSE`](LICENSE)). Free to use personally or internally inside an organization; no competing products or resale. This is a source-available license, not an OSI open-source license.
+
+## Disclaimer & Contributions
+
+Output is a deterministic triage memo offered *as is*, without warranty of any kind, and **does not constitute legal advice**. A qualified lawyer must review and sign off before relying on any result.
+
+External code contributions are not accepted at this time.
