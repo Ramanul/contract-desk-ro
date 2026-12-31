@@ -1,5 +1,7 @@
 # Contract Desk (RO)
 
+![License](https://img.shields.io/github/license/Ramanul/contract-desk-ro)
+
 Deterministic contract review for Romanian-law documents, wrapped as an AutoClaw skill.
 
 Most "AI contract review" demos invent statute numbers. This one separates the two jobs:
